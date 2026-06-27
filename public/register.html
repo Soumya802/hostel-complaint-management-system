@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Create Student Account</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <h1>Create Student Account</h1>
+
+    <p class="subtitle">
+        Register to submit hostel complaints.
+    </p>
+
+    <input
+        type="text"
+        id="name"
+        placeholder="Full Name">
+
+    <input
+        type="text"
+        id="rollNo"
+        placeholder="Roll Number">
+
+    <select id="hostel">
+
+        <option value="">Select Hostel</option>
+
+        <option>Rajputana Hostel</option>
+        <option>Limbdi Hostel</option>
+        <option>Morvi Hostel</option>
+        <option>Dhanrajgiri Hostel</option>
+        <option>Ramanujan Hostel</option>
+        <option>Vishwakarma Hostel</option>
+        <option>Other</option>
+
+    </select>
+
+    <input
+        type="text"
+        id="roomNo"
+        placeholder="Room Number">
+
+    <input
+        type="email"
+        id="email"
+        placeholder="College Email">
+
+    <input
+        type="password"
+        id="password"
+        placeholder="Password">
+
+    <button onclick="registerStudent()">
+
+        Create Account
+
+    </button>
+
+    <br><br>
+
+    <p>
+
+        Already have an account?
+
+        <a href="login.html">Login</a>
+
+    </p>
+
+    <br>
+
+    <a href="index.html">
+
+        ← Back to Home
+
+    </a>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>

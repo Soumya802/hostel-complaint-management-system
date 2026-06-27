@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <h1>Student Dashboard</h1>
+
+    <p id="welcome"></p>
+
+    <p id="studentInfo"></p>
+
+    <hr>
+
+    <h2>Raise a Complaint</h2>
+
+    <select id="category">
+        <option value="">Select Complaint Category</option>
+        <option>Mess Food</option>
+        <option>Electrical</option>
+        <option>Cleaning</option>
+        <option>Plumbing</option>
+        <option>Furniture</option>
+        <option>Internet / WiFi</option>
+        <option>Water Supply</option>
+        <option>Other</option>
+    </select>
+
+    <textarea
+        id="description"
+        rows="5"
+        placeholder="Describe your complaint"></textarea>
+
+    <button onclick="submitComplaint()">
+        Submit Complaint
+    </button>
+
+    <hr>
+
+    <h2>My Complaints</h2>
+
+    <div id="complaints"></div>
+
+    <br>
+
+    <button onclick="logoutStudent()">
+        Logout
+    </button>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
